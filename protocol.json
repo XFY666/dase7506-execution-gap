@@ -1,0 +1,85 @@
+{
+  "design": {
+    "arms": [
+      "solo",
+      "repeat",
+      "contrast",
+      "reason"
+    ],
+    "cap": 256,
+    "files": {
+      "contexts.txt": "047b760e09ad84c165307d0e57a91ecbfd5f7442018f890e3a963fad8cfdca11",
+      "generation/ace/data_e.py": "45b16b40a56df90b84b1429568d1f2a295210cc225b9903d514faf70b864b4cc",
+      "generation/ace/gguf_followup_runtime.py": "0b63d808ef4c194f33b903b82989f201d0b2515b232d0ab3007e351287899803",
+      "generation/ace/program_math.py": "aab1cfcf4ec740a45a67ebf79fc7d566609160ab040eec6f1984340dd921f4ca",
+      "generation/followup_data/gguf_asset_manifest.json": "08d82cf8639cf16e3585e1e3d125c9c2ed44fd2381ba870d7c91b8001674c9a9",
+      "scope.py": "144941e2266d6c64eb5738d037fa81fb006c0edea804b1677e6f731112d45263"
+    },
+    "other": "All other contrasts descriptive. Unusable outputs count as wrong. No fallback or retries.",
+    "primary": "contrast minus repeat on both-scopes-correct after exact execution",
+    "runtime": {
+      "adapter_support": false,
+      "backend": "llama-cpp-python",
+      "backend_version": "0.3.19",
+      "chat_template": "manual Qwen ChatML, checked against the GGUF embedded Jinja template on every request",
+      "completion_accounting": "actual tokens yielded by Llama.generate, through the first EOG token inclusive",
+      "cross_call_kv_cache_reuse": false,
+      "device": "cpu",
+      "do_sample": false,
+      "embedding": false,
+      "execution_mode": "serial_sequences_in_requested_batch",
+      "flash_attn": false,
+      "greedy_settings": {
+        "frequency_penalty": 0.0,
+        "min_p": 0.0,
+        "mirostat_eta": 0.1,
+        "mirostat_mode": 0,
+        "mirostat_tau": 5.0,
+        "penalize_nl": false,
+        "presence_penalty": 0.0,
+        "repeat_penalty": 1.0,
+        "reset": true,
+        "temp": 0.0,
+        "tfs_z": 1.0,
+        "top_k": 0,
+        "top_p": 1.0,
+        "typical_p": 1.0
+      },
+      "input_add_bos": false,
+      "input_parse_special": true,
+      "logits_all": false,
+      "n_batch": 64,
+      "n_ctx": 2048,
+      "n_gpu_layers": 0,
+      "n_ubatch": 64,
+      "no_perf": true,
+      "num_beams": 1,
+      "offload_kqv": false,
+      "output_stop_rule": "first actual token classified as end-of-generation by the GGUF vocabulary, or the output cap",
+      "physical_sequence_batch_size": 1,
+      "quantization": "Q8_0",
+      "reset_before_each_sequence": true,
+      "seed": 0,
+      "text_decoding": "GGUF detokenize(special=False), UTF-8 errors=replace",
+      "torch_dependency": false,
+      "use_mlock": false,
+      "use_mmap": true
+    },
+    "splits": {
+      "dev": {
+        "cases": "42512414b2ecee3c172cc2b8b5e0c50c0084b93444af232b890331d914094cba",
+        "n": 16,
+        "prompts": "f89138b565e00c5201b4e9a6c82b751ce9a9b8f0cfe4fd5d652437bd7426e0d3"
+      },
+      "test": {
+        "cases": "ca3821aaf9258d37bb3c7fc3a2a7e40067b6f7552155ed9718e51c99d321365b",
+        "n": 512,
+        "prompts": "84e06017d0225ea224a8598d7893328aba43f8b7946c3aa5f648078babd613dc"
+      }
+    },
+    "threads": 3,
+    "uncertainty": "percentile interval 2.5/97.5, linear interpolation, 10000 context bootstraps, seed 1729",
+    "unit": "32 contexts, equally weighted; average the two paired draws per context"
+  },
+  "utc": "2026-12-12T11:31:11.268456+00:00"
+}

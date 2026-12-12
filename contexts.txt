@@ -1,0 +1,35 @@
+# sign|story [once/per group]. First two rows for smoke tests only.
+-|A lab has {g} trays with {b} vials on each tray. A technician removes {c} vials [in total/from each tray]. How many vials remain in the lab?
++|There are {g} jars, each holding {b} buttons. Kai adds {c} buttons [in total/to each jar]. How many buttons are now in the jars?
+-|A shop stocks {g} boxes with {b} mugs in each. It sells {c} mugs [in total/from each box]. How many of the original mugs are left?
++|A library has {g} shelves holding {b} novels apiece. A librarian adds {c} more novels [across all shelves combined/to every shelf]. How many novels are on the shelves now?
+-|Each of {g} classrooms has {b} working tablets. During the week {c} tablets break [across all these rooms combined/in every classroom]. How many of these tablets still work?
++|A theater charges {b} dollars per seat. I book {g} seats and pay a service fee of {c} dollars [for the whole booking/for each seat]. How many dollars do I pay altogether?
+-|Mia orders {g} lamps priced at {b} dollars each. The store takes {c} dollars off [the order as a whole/the price of each lamp]. What is the final cost in dollars?
++|For {g} days a courier makes {b} regular deliveries per day. The courier also makes {c} extra deliveries [over the entire period/on each of those days]. How many deliveries does the courier make in all?
+-|A bus company runs {g} coaches, each with {b} seats. It keeps {c} seats empty [in total/on every coach]. All other seats are filled. How many passengers are seated?
++|A museum receives {g} collections of {b} stamps each. The donor includes {c} bonus stamps [in the shipment as a whole/with each collection]. How many stamps arrive altogether?
+-|There are {g} trees with {b} ripe pears on every tree. Luis picks {c} pears [altogether/from every tree]. How many ripe pears remain on the trees?
++|A player earns {b} points in each of {g} rounds. A bonus of {c} points is awarded [once for the whole game/once per round]. What is the player's final score?
+-|An office buys {g} packs of {b} envelopes apiece. Staff use {c} envelopes [in all/from each pack]. How many envelopes remain unused?
++|The {g} tanks in a garden each contain {b} liters of water. Kim pours in {c} liters [in total/per tank]. How many liters do the tanks hold altogether after that?
+-|For {g} shifts a worker earns {b} dollars per shift before tax. The employer deducts {c} dollars [once from the total pay/from each shift's pay]. How many dollars does the worker take home?
++|A printer has {g} orders for {b} posters each. The client requests {c} additional posters [in total/per order]. How many posters must be printed?
+-|A bakery fills {g} racks with {b} loaves per rack. It donates {c} loaves [altogether/from each rack]. How many loaves does it have left?
++|Each of {g} boats carries {b} passengers. Then {c} more passengers board [the fleet in total/each boat]. How many passengers are now aboard the fleet?
+-|A venue planned {g} sessions of {b} minutes each. The organizer cuts {c} minutes [from the entire schedule/from every session]. How many minutes of sessions remain?
++|A tailor needs {g} strips of fabric, each {b} centimeters long. The tailor budgets an extra {c} centimeters [for the entire project/for each strip] to allow for seams. How many centimeters are budgeted in total?
+-|The {g} teams each start with {b} players. Later {c} players withdraw [from the tournament in total/from every team]. How many players remain across the teams?
++|A family rents {g} bikes at {b} dollars per bike. Insurance costs another {c} dollars [for the entire group/per bike]. What is the rental cost including insurance in dollars?
+-|A school orders {g} cartons with {b} juice boxes per carton. On arrival {c} juice boxes are leaking [in the whole shipment/in each carton]. How many juice boxes are intact?
++|An editor assembles {g} chapters of {b} pages each and adds {c} pages of illustrations [to the book as a whole/to each chapter]. How many pages are in the finished book?
+-|In a game, Alex scores {b} points per match for {g} matches before penalties. Alex loses {c} points [in total/per match] in penalties. How many points does Alex keep?
++|A factory produces {b} bolts on each of {g} machines. During overtime it makes {c} more bolts [across all machines combined/on each machine]. How many bolts are produced in all?
+-|A zoo prepares {g} baskets with {b} apples in each. Keepers feed the animals {c} apples [in total/from every basket]. How many apples are left in the baskets?
++|A farmer plants {g} rows with {b} seedlings per row. Later the farmer plants {c} more seedlings [in total/in every row]. How many seedlings are planted altogether?
+-|A club sets aside {b} dollars for each of {g} events. It spends {c} dollars [in total/per event] from that budget. How many dollars remain in the budget?
++|A bus route has {g} segments lasting {b} minutes each. Delays add {c} minutes [to the whole trip/to every segment]. How long does the trip take in minutes?
+-|A factory has {g} batches of {b} components each. Inspectors reject {c} components [overall/per batch]. How many components pass inspection?
++|A charity receives {g} donations of {b} dollars each. A sponsor adds {c} dollars [once to the overall fund/for every donation]. How many dollars has the charity received in all?
+-|A warehouse stores {g} rolls of cable, each {b} meters long. A builder cuts off {c} meters [altogether/from each roll]. How many meters of cable remain on the rolls?
++|A photographer prints {b} pictures for each of {g} albums. Then she prints {c} extra pictures [altogether/for every album]. How many pictures does she print in total?
