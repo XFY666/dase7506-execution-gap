@@ -1,0 +1,63 @@
+{
+  "backend_sha256": "0476b4bbb2e1e53d0760309eecc0d5d4e3f32ed06fc4d10c65d753fcb9d19c8d",
+  "batch_size": 1,
+  "exclusion_audit_sha256": "dc602f34ef3fc89de44977e6beee7a85d8e4ef8d449d7d2fe93d0e13a7e588c5",
+  "max_new_tokens": 256,
+  "model_sha256": "c0e57c14dd211eae03a7ae6645381bede462303684b4190886940b4406b64713",
+  "packages": {
+    "diskcache": "5.6.3",
+    "jinja2": "3.1.6",
+    "llama-cpp-python": "0.3.19",
+    "numpy": "2.5.5",
+    "typing-extensions": "4.16.0"
+  },
+  "prompt_sha256": "deb22d6eb65e6d9b448f001b82f1740411a64a71d4645d8544d32438239feceb",
+  "source": {
+    "files": {
+      "ace/data_e.py": "45b16b40a56df90b84b1429568d1f2a295210cc225b9903d514faf70b864b4cc",
+      "ace/followup_runtime.py": "fae6a777e8ca65ab4ac8366968f59db036eb56c10dcc5dcf7c94775e8e8f5019",
+      "ace/gguf_followup_runtime.py": "0b63d808ef4c194f33b903b82989f201d0b2515b232d0ab3007e351287899803",
+      "ace/program_math.py": "aab1cfcf4ec740a45a67ebf79fc7d566609160ab040eec6f1984340dd921f4ca",
+      "ace/program_math_gguf.py": "3eeaf36f356c265071adeea2d045782ffdccc18a545514a70bdb351de1cd7480",
+      "docs/PROGRAM_MATH_GGUF_PROTOCOL.md": "43322a3266431720a03dcca84349ee59ee06062952bf7462ecb9b8406ed4aab8",
+      "docs/PROGRAM_MATH_PROTOCOL.md": "493cb2d033c1b1c86cfb631749b04446612f228f141b692a9874cc59d7d7a376",
+      "followup_data/gguf_asset_manifest.json": "08d82cf8639cf16e3585e1e3d125c9c2ed44fd2381ba870d7c91b8001674c9a9",
+      "followup_data/llama_native_source_manifest.json": "fa7e0a72247f3914a7a8643b3498799054aab1071433f53bb0f49cbf3d898740",
+      "scripts/build_followup_gguf_runtime.py": "b83f8a1353f4562611af9a2884f7aefb5901af88b3d7b1e787efa9d56fdf9fe1",
+      "scripts/run_program_math.py": "fd89d9e87b63d1aca0c2c40b65b50e205f3274ff819399589ddac4e93de01111",
+      "scripts/run_program_math_gguf.py": "a117d0a9b6f87508cdb25a25f5acc19cd2d28555c2a83666f1098a440d6a0a27"
+    },
+    "sha256": "c0e706a5ba789ebc585a35e98abecc2353f693f8a5899f402953394f04b53611"
+  },
+  "splits": {
+    "dev": {
+      "completion_token_ids_sha256": "78776f0133c9d2b38fcc32b4951dbd59d27897966af395ba1427ea5c068a6434",
+      "conditions": [
+        "answer_only",
+        "concise_cot",
+        "single_expression",
+        "multi_assignment"
+      ],
+      "data_sha256": "3a79ef69be492e8aee2a8be10c74d7dfaa30e58f0a9754b9aa53be8fa21d2841",
+      "n": 24,
+      "prompt_token_ids_sha256": "c83b0fe9784513c55b9f3c8e251e8a3a670382916d83aaefd299da49c0843db1",
+      "questions_sha256": "4295850beb7aab3c1cdbc2b3f3cd7e601c8506484c32f7c2dc09ca17966ccd68",
+      "rendered_prompt_sha256": "f34eebcc63deb65d13b1c8e8fe4c57997b0700e27a38fac3c22b23bf30d15e79"
+    },
+    "test": {
+      "completion_token_ids_sha256": "29bbb04ac8ddea18e1652aff77831132af76accc1781bc92efb29ad6e7e37ced",
+      "conditions": [
+        "answer_only",
+        "concise_cot",
+        "single_expression",
+        "multi_assignment"
+      ],
+      "data_sha256": "bcc8ba7ac1747055f91ed96da92d553a14a6f1bdaa772807db7842d87f9d51ad",
+      "n": 128,
+      "prompt_token_ids_sha256": "3dc06a6b34b020294a089a4b9edae12c2fa911585157f9a5add5424b082178f0",
+      "questions_sha256": "37a467937a56bc4a4feb9d2083855666e4ea4366fc35ed295042a87ed6f75e89",
+      "rendered_prompt_sha256": "40eb0bd5f538e3a6d47e64ecfaf175634a953405c286d8960c185f469e7f0d84"
+    }
+  },
+  "threads": 3
+}

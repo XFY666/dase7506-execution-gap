@@ -1,0 +1,17 @@
+{
+  "evidence": {
+    "choice_dev.attempts": "e3b06857e2630fe6dc6ef02bab5a92073a4e2b9e77a13bfe0715dda1983322cb",
+    "choice_dev.jsonl.gz": "7872b67d9517a038ff77aad6753b48d7de4e5e343831436f508630b27507b6e0",
+    "choice_test.attempts": "07d1b3d21f51b8abe147d5009ea2a672c13b1a78fd590f647beb113d2d2281cd",
+    "choice_test.jsonl.gz": "0c058b5006125b69220b588c983cc0fae266ef3ddb5470c4dd0193b56edc7d99",
+    "dev.attempts": "28f513e41b4be371cc507ea220c8b9bd51ad022fe3615ae16f5d40955cf60ca3",
+    "dev.jsonl.gz": "65d234ae9efef985b81fa56c4e88c955f63ac2b90c43028d79efb3849855fbfa",
+    "dev.runtime.json": "6b650a7d6890569137865286fafe20652d8812b5213eab8c1d62001260ad989c",
+    "gsm_dev.jsonl.gz": "5475d0a4cd90539c535d30a62f4f162570b6353b57bee2a8685e568166415aaa",
+    "gsm_test.jsonl.gz": "e1f71a2eeb8e1e70e9672e3aecdf25a2ac11eb69cd3f3275516317652c1bdc9b",
+    "test.attempts": "2a54bb42f7849b572be422e9aa2cefebd15acf130e2d77ae3af5359f906b9f97",
+    "test.jsonl.gz": "13cac74c2d7b69c0ccba8141176cd0cedcd6a55ee59db91aa19a21732a1dbeb8",
+    "test.runtime.json": "5adf1a7dd1a55b802bafa98d7c29b1288ca3d70c8d94355f4600d8e005d0fe78"
+  },
+  "expected": "c8588b48c434d16db0e62bbb82bdae3e65ead05dd76788cd440dafc5ff1062d9"
+}

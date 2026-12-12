@@ -1,0 +1,7 @@
+/.venv/
+/build/
+/models/
+/results/
+__pycache__/
+*.pyc
+*.gguf

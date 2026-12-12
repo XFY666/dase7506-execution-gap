@@ -1,0 +1,16 @@
+{
+  "backend": "23828e582f2fea154abb120b68f3791d9cfb42e5a028667e659b0d07df54da4d",
+  "native": "0994ed5730541c41568bdfb5104bc640c119ccaccea4897a3214caa205eaf309",
+  "packages": {
+    "diskcache": "5.6.3",
+    "jinja2": "3.1.6",
+    "llama-cpp-python": "0.3.19",
+    "numpy": "2.5.5",
+    "typing-extensions": "4.16.0"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "protocol": "a21ed99e59614fb34d96a2776b3243fc4b18ea974239cedcb7f8c800a91b7231",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "split": "test",
+  "weights": "ca59ca7f13d0e15a8cfa77bd17e65d24f6844b554a7b6c12e07a5f89ff76844e"
+}
