@@ -84,4 +84,4 @@ python -m pip install -r requirements-paper.txt
 python paper.py
 ```
 
-This creates `build/paper.pdf`. The optional arguments `--author` and `--out` set the author line and local output path. Keep personal details out of public commits. The paper describes how AI assistance was used.
+This creates `build/paper.pdf`. The optional arguments `--author` and `--out` set the author line and local output path. Keep personal details out of public commits.
