@@ -1,0 +1,17 @@
+{
+  "raw/binding_tokens.json": "a1d29dbb3a2187ca6a22b0c47fb4ebafa8d417519a445e3d430d1aa5c4317f5e",
+  "raw/dev_qwen.jsonl.gz": "acb783818d929d79fd8a52caf1fbfc32e9be9bef265a8d878340b99e5b80c8c9",
+  "raw/dev_smol.jsonl.gz": "93fc0320b38d6da6f4f33f65b6e6ae3780add26d48b0a9fe5686cdf2afd5f1be",
+  "raw/interrupted/qwen_synth.jsonl.gz": "7f4f5659d9f24763132577eb2b2474d334775a32a2c2decb657ca39d7af356e9",
+  "raw/interrupted/smol_synth.jsonl.gz": "631399aac7af6cb8d1fd94e7f05e53f9dd7597068b40620887396c5b5abfa861",
+  "raw/large_real.jsonl.gz": "81201fe39ccce50e95bcbab5002a5b4074eca83028e597b6c454f870f041da54",
+  "raw/large_synth.jsonl.gz": "a1954e8e927e08571cfcf9e260c37a3a4abe481056afa834963e9da29490b495",
+  "raw/large_tokens.json": "0402ffbeb3295743ec2ac70a7e9fb10d738ffe86ed2f460349ce4f19208a3425",
+  "raw/qwen_binding.jsonl.gz": "27b9c7930871f5c74a9963e8c596bf39f8d236d0dc12a250973c6310d9cb48a1",
+  "raw/qwen_real.jsonl.gz": "63b0dca44b567103d4ba3b2d3d695cc4cfbd13f845e0b5c7434dbb13ed868de9",
+  "raw/qwen_synth.jsonl.gz": "fa8b4c2a399dbc8c28800f4f4e73fb98cbcbd59afb5aeb488c7439adabf037a0",
+  "raw/qwen_tokens.json": "c12ed231efb322559bebc3be47353e2ede2d6d3873f75286dd0b66a4df1ad206",
+  "raw/smol_real.jsonl.gz": "3e8f96fd9feb0d484b7bf07cb8c84b3f3eb87dfcafd2b91a5c810f6690a31285",
+  "raw/smol_synth.jsonl.gz": "1ae2b9c7227cb25b525f644b13724666b8c2428485a6ee0fdcab23d2791e3d92",
+  "raw/smol_tokens.json": "32b49e7b0d8434c83e2af298b76ec8c613cb64144b053e5dc83cfb399e3b1a3a"
+}

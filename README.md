@@ -1,3 +1,21 @@
+# Whose Question Did the Model Solve?
+
+The **current DASE7506 project** lives in [context-interference/](context-interference/). It tests how an unsolved second question affects arithmetic expression generation. The release covers three checkpoints, controlled role reversals, a separate GSM8K transfer sample and a follow-up on operand selection.
+
+Start here with Python 3.12 and no external packages.
+
+```sh
+cd context-interference
+python reproduce.py
+python -m unittest -v test_project
+```
+
+The [full instructions](context-interference/README.md) distinguish offline verification, fresh model inference and rebuilding the paper. All files below this introduction refer to the earlier motivating pilot, preserved for transparency.
+
+---
+
+## Earlier pilot
+
 # When “Each” Changes the Equation
 
 Can a minimally different reference question help a small model distinguish a change made **once** from the same change made **per group**? This is an individual DASE7506 project. Its primary experiment is a controlled set of 64 paired word problems. A previous GSM8K study motivated the question. Its results stay separate.
