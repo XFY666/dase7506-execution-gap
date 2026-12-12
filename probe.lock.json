@@ -1,0 +1,16 @@
+{
+  "design": {
+    "analysis": "orient A-B toward per-group, average the two orders, require strict sign for correctness",
+    "diagnostic": "per-group preference for each minus that for total; report positive, zero, negative pairs",
+    "inputs": {
+      "dev": "7bf17b228131e9f6fea2816db752a6f270f20e0d93ce94a45b6addefb2826a27",
+      "test": "17ef264c5a67453bca3a0e9bfab6a7bf706a2337fd0888a17bebaaca671c849d"
+    },
+    "measurement": "first-token logits for bare A and B, no sampling, reset every request",
+    "scope_lock": "a21ed99e59614fb34d96a2776b3243fc4b18ea974239cedcb7f8c800a91b7231",
+    "source": "c717dccb6eb51018eedc1fe675ff31eca5c143460479a468070c5e3960fc71df",
+    "status": "supplemental design added during main acquisition, prior to reading main test predictions",
+    "threads": 2
+  },
+  "utc": "2026-12-12T11:39:05.141381+00:00"
+}
